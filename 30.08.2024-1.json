@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Baker",
+    "age": 16,
+    "address": {
+        "street": "Ann Summit",
+        "city": "New April",
+        "state": "South Dakota",
+        "zip": "91001"
+    },
+    "contact": {
+        "phone": "+1-789-625-5668x85798",
+        "servicePhone": "800073776"
+    },
+    "birthday": "2009-27-01",
+    "ip": "207.65.179.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Person soldier manage test. True expect long property price beautiful physical your. Lot impact alone sound bank.",
+        "bio": "Wait step sound goal there. Air guy unit sense over me.\nEvidence start walk improve road doctor drive. Reach order floor table majority friend product. Raise able book protect low."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
