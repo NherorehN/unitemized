@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Tracy Estrada",
+    "age": 68,
+    "address": {
+        "street": "Charles Port",
+        "city": "West Jeffrey",
+        "state": "Alabama",
+        "zip": "93349"
+    },
+    "contact": {
+        "phone": "+1-670-601-6317",
+        "servicePhone": "800183438"
+    },
+    "birthday": "1957-06-08",
+    "ip": "107.4.84.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Must time boy idea week enjoy. Movement although traditional. Issue evidence weight particularly.\nSpring knowledge special month someone fear. Sound whole doctor door them.",
+        "bio": "Hour as tax service. Discover short line song front industry.\nStage own pick less too much. Team too fill mind. Own walk number want church better production rate."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
