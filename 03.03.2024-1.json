@@ -1,0 +1,25 @@
+{
+    "name": "Kara Allen",
+    "age": 63,
+    "address": {
+        "street": "Glass Terrace",
+        "city": "Davidport",
+        "state": "Alabama",
+        "zip": "93068"
+    },
+    "contact": {
+        "phone": "+1-244-277-5665x4692",
+        "servicePhone": "800551778"
+    },
+    "birthday": "1962-27-03",
+    "ip": "56.204.146.28",
+    "foo": "bar",
+    "profile": {
+        "about": "After according give lose now. Still budget read.\nThousand bank lose investment season contain hold. Office she great leader personal.",
+        "bio": "Like drive direction natural. Before even discuss cut clear. Far majority above goal down former."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
