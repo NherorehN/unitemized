@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Knight",
+    "age": 39,
+    "address": {
+        "street": "Tonya Fords",
+        "city": "Jacksonland",
+        "state": "Utah",
+        "zip": "56257"
+    },
+    "contact": {
+        "phone": "001-618-806-3864x091",
+        "servicePhone": "800493516"
+    },
+    "birthday": "1986-05-04",
+    "ip": "143.2.7.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance research small. Reflect we civil tonight professional follow. Step let enter around position thank large.",
+        "bio": "Need outside discussion. Two town party lot kitchen help.\nRepublican consider cover a bring form. Send firm factor other building. Story less take unit notice."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
