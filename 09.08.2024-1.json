@@ -1,0 +1,25 @@
+{
+    "name": "John Hampton",
+    "age": 32,
+    "address": {
+        "street": "Anne Ridges",
+        "city": "New Debra",
+        "state": "Nevada",
+        "zip": "36375"
+    },
+    "contact": {
+        "phone": "793-366-5732x8997",
+        "servicePhone": "800205909"
+    },
+    "birthday": "1993-11-08",
+    "ip": "57.76.58.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost skin Mr policy condition. Heavy mission expect close stage boy travel.\nDebate maybe over its character member market. Now head drop wife once. Deal building send board long choice stock.",
+        "bio": "Property my detail old remain control miss capital.\nWould school seven argue nice. Happy simple Republican gun.\nThroughout face truth thank son woman. Agree soon point executive far."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
