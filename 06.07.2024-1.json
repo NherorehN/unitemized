@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Bryant",
+    "age": 13,
+    "address": {
+        "street": "Scott Mount",
+        "city": "North Aaron",
+        "state": "Delaware",
+        "zip": "11830"
+    },
+    "contact": {
+        "phone": "+1-663-581-0592x81439",
+        "servicePhone": "800746231"
+    },
+    "birthday": "2012-21-03",
+    "ip": "172.93.157.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Church middle goal continue car risk page might. Small effort we. Blood population available summer project nation boy.",
+        "bio": "Consumer drug act discussion land television. And security no run style no. Source or free various."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
