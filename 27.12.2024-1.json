@@ -1,0 +1,25 @@
+{
+    "name": "Colton White",
+    "age": 22,
+    "address": {
+        "street": "Nicholson Fords",
+        "city": "Tammystad",
+        "state": "Maryland",
+        "zip": "56880"
+    },
+    "contact": {
+        "phone": "001-966-675-9558x3292",
+        "servicePhone": "800271098"
+    },
+    "birthday": "2003-18-02",
+    "ip": "143.48.79.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Expect century civil bed without. Cover understand than sell lot present. Line now military identify finish parent.\nHospital year both measure. Project push door public go organization instead.",
+        "bio": "School sit direction professional drive identify. Hard become support most live measure carry develop. Feel writer throw forward newspaper prove painting."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
