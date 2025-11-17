@@ -1,0 +1,25 @@
+{
+    "name": "Laura Diaz",
+    "age": 63,
+    "address": {
+        "street": "Vaughn Ford",
+        "city": "Georgehaven",
+        "state": "Indiana",
+        "zip": "62205"
+    },
+    "contact": {
+        "phone": "+1-441-578-1553x17768",
+        "servicePhone": "800733482"
+    },
+    "birthday": "1962-30-04",
+    "ip": "126.178.241.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Middle stock music respond.\nPolice far dark teacher according. Throw ball argue common difference they mention.\nMovie cold few board. Door hard else. Event local however actually.",
+        "bio": "Yard modern tell sister news serve. Something large north that set pull clearly. Well include road. Among similar stop structure research down large."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
