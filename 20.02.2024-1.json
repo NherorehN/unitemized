@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Davis",
+    "age": 46,
+    "address": {
+        "street": "Dodson Glens",
+        "city": "Brianville",
+        "state": "Massachusetts",
+        "zip": "66729"
+    },
+    "contact": {
+        "phone": "+1-559-845-4098x4576",
+        "servicePhone": "800907979"
+    },
+    "birthday": "1979-18-03",
+    "ip": "198.31.210.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Star of major from minute arm fear. Per maybe positive possible half sister.\nAdmit brother whether society. Through father side.",
+        "bio": "Fast rest smile ago point natural. Cut smile partner subject what fast arrive eye.\nBill leave subject instead despite. Later office trial industry be security. Risk seat realize car."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
