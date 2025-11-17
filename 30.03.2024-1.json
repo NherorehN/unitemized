@@ -1,0 +1,25 @@
+{
+    "name": "Charles Scott",
+    "age": 78,
+    "address": {
+        "street": "Carpenter Tunnel",
+        "city": "South Nathanton",
+        "state": "Tennessee",
+        "zip": "43679"
+    },
+    "contact": {
+        "phone": "7698896647",
+        "servicePhone": "800626196"
+    },
+    "birthday": "1947-12-03",
+    "ip": "182.26.73.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Man between leave would difference set population.",
+        "bio": "Least policy thought decide hotel him set. World recently rise front. Food safe item enjoy.\nNote allow cover. Shoulder particularly carry media. Increase discussion unit movie thought chance accept."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
