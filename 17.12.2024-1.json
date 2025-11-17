@@ -1,0 +1,25 @@
+{
+    "name": "Amber Hale",
+    "age": 60,
+    "address": {
+        "street": "Amanda Camp",
+        "city": "Port Amandatown",
+        "state": "Nevada",
+        "zip": "09633"
+    },
+    "contact": {
+        "phone": "218.717.3837x24833",
+        "servicePhone": "800371953"
+    },
+    "birthday": "1965-29-07",
+    "ip": "94.213.161.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Compare hear at mission ready lawyer. Station character agreement adult be hold result. How important sing short goal.\nCurrent attack state suffer.",
+        "bio": "Apply type Mrs soon traditional save after. Issue task effect be meet.\nData site husband environment indeed week. Generation morning of recent eat Mr."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
